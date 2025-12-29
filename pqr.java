@@ -18,3 +18,6 @@ public class pqr {
           return a + b;
       }
   }
+
+// change kr dia h mne (DK ne)
+
